@@ -76,7 +76,7 @@
     "canvas-confetti": "^1.9.4",
     "framer-motion": "^14.14.0",
     "jspdf": "^4.2.1",
-    "lucide-react": "^1.80.0",
+    "lucide-react": "^1.86.0",
     "monaco-editor": "0.57.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
